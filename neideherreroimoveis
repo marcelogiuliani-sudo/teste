@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <br>
+    <!-
+- SEO Meta Tags -->
+    <title>Neide Herrero Imóveis
+- Venda e Locação de Imóveis em Campo Grande MS | CRECI-MS 13863</title>
+    <meta name="description" content="Neide Herrero Imóveis
+- Especialistas em compra, venda e locação de imóveis residenciais e comerciais em Campo Grande MS. Mais de 15 anos de experiência no mercado imobiliário. Atendimento personalizado e consultoria gratuita. CRECI-MS 13863." />
+    <meta name="keywords" content="imóveis Campo Grande MS, venda de imóveis, locação de imóveis, casas à venda, apartamentos para alugar, Neide Herrero, CRECI-MS 13863, imobiliária Campo Grande, corretora de imóveis" />
+    <link rel="canonical" href="https://neideherreroimoveis.com.br/" />
+    <meta name="last-modified" content="2025-01-01" />
+  <br>
+    <!-
+- Geo Tags -->
+    <meta name="geo.region" content="BR-MS" />
+    <meta name="geo.placename" content="Campo Grande" />
+    <meta name="geo.position" content="-20.4697;-54.6201" />
+  <br>
+    <!-
+- Open Graph -->
+    <meta property="og:title" content="Neide Herrero Imóveis
+- Venda e Locação de Imóveis em Campo Grande MS" />
+    <meta property="og:description" content="Especialistas em compra, venda e locação de imóveis. Mais de 15 anos de experiência. Atendimento personalizado." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://neideherreroimoveis.com.br/" />
+    <meta property="og:locale" content="pt_BR" />
+  <br>
+    <!-
+- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Neide Herrero Imóveis
+- Venda e Locação de Imóveis" />
+    <meta name="twitter:description" content="Especialistas em compra, venda e locação de imóveis em Campo Grande MS" />
+  <br>
+    <!-
+- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css" rel="stylesheet" />
+  <br>
+    <!-
+- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&family=Montserrat:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  <br>
+    <!-
+- Readdy Agent Widget -->
+    <script
+      src="https://readdy.ai/api/public/assistant/widget?projectId=4cc648be-ef02-43c5-b66d-dca7eeb80593"
+      mode="hybrid"
+      voice-show-transcript="true"
+      theme="light"
+      size="compact"
+      accent-color="#8B6F47"
+      button-base-color="#000000"
+      button-accent-color="#FFFFFF"
+      defer
+    ></script>
+  </body>
+</html>
